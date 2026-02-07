@@ -1,2 +1,7 @@
 # crunchblox-2009
-A complete receation of ROBLOX in 2009 made using Unity and WASM!
+What is it?
+# Crunchblox (2009) is a creation of the 2009 Roblox Client made in unity for WebGL ports and optimized gameplay for stuff like chromebooks!
+What devices can I play it on?
+# Currently only supported on PC/Computer devices
+
+# V1 Beta
